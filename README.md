@@ -1,6 +1,9 @@
 Me chamo Anderson Sampaio.
 
-Este é codigo de meu simulador financeiro do lar em Python. O Mesmo foi desenvolvido com a finalidade de simplificar a gestão financeira de uma familia, sem a necessidade que criar um planilha para isso.
+Apresento duas aplicações aqui: 
+
+1 - Simulador financeiro em Python;
+2 - Menu - Uma aplicação desenvolvido em C++
 
 
 
